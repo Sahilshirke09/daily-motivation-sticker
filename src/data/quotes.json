@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs"
+  },
+  {
+    "id": 2,
+    "text": "Discipline is choosing between what you want now and what you want most.",
+    "author": "Abraham Lincoln"
+  },
+  {
+    "id": 3,
+    "text": "It always seems impossible until it is done.",
+    "author": "Nelson Mandela"
+  },
+  {
+    "id": 4,
+    "text": "Small steps in the right direction can turn out to be the biggest step of your life.",
+    "author": "Naeem Callaway"
+  },
+  {
+    "id": 5,
+    "text": "Focus on progress, not perfection.",
+    "author": "Bill Phillips"
+  },
+  {
+    "id": 6,
+    "text": "Your future is created by what you do today, not tomorrow.",
+    "author": "Robert Kiyosaki"
+  }
+]
